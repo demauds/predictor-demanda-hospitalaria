@@ -118,15 +118,7 @@ python -m forecasting.runner --input-dir datasets_regionales --level region --jo
 python -m forecasting.runner --input-dir datasets_hospitales --level hospital --jobs 4
 ```
 
-**Parámetros opcionales del CLI:**
 
-| Parámetro        | Default       | Descripción                                |
-|------------------|---------------|--------------------------------------------|
-| `--out-dir`      | `resultados`  | Carpeta de salida                          |
-| `--jobs`         | `1`           | Procesos paralelos (`-1` = todos los cores)|
-| `--horizon`      | `4`           | Semanas a pronosticar                      |
-| `--test-weeks`   | `52`          | Semanas del período de test                |
-| `--no-plots`     | `false`       | Omitir generación de gráficos              |
 
 ### 3. Ver resultados
 

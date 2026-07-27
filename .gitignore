@@ -1,0 +1,19 @@
+.venv*
+/.venv/*
+venv/*
+
+# Pipeline de forecasting (app/)
+app/.venv/
+# Resultados: se VERSIONAN metricas.json + graficos (los necesita el frontend/Docker);
+# se ignoran los modelos serializados (pesan mucho y el frontend no los usa).
+app/resultados/**/modelo.pkl
+app/resultados_test/
+app/datasets_regionales/
+app/datasets_hospitales/
+**/__pycache__/
+
+# Sitio web de resultados: index.html y build_web.py se versionan; lo generado no.
+app/web/data.js
+app/web/assets/
+
+.claude

@@ -175,7 +175,3 @@ docker compose up --build
 ```
 
 ---
-
-## Documentación Técnica
-
-Para detalles sobre las decisiones de diseño, selección de modelos, métricas, validación walk-forward y diagnóstico de residuos, consultar [`README_forecasting.md`](app/README_forecasting.md).
